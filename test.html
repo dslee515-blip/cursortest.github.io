@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회사 소개</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-image: url('data:image/jpeg;base64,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');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.5);
+            z-index: -1;
+        }
+
+        /* 네비게이션 */
+        nav {
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+
+        nav .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 2rem;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 2rem;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #3498db;
+        }
+
+        /* 히어로 섹션 */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 150px 2rem 100px;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 2rem;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 30px;
+            background: white;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        /* 섹션 공통 스타일 */
+        section {
+            padding: 80px 2rem;
+            position: relative;
+            background: rgba(255, 255, 255, 0.9);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #2c3e50;
+        }
+
+        /* 회사 소개 */
+        .about {
+            background: rgba(248, 249, 250, 0.9);
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+        }
+
+        .about-text {
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        .about-image {
+            background: #ddd;
+            height: 300px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+        }
+
+        /* 서비스 */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .service-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-card h3 {
+            margin-bottom: 1rem;
+            color: #2c3e50;
+        }
+
+        /* 연락처 */
+        .contact {
+            background: rgba(44, 62, 80, 0.9);
+            color: white;
+        }
+
+        .contact-content {
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-info {
+            margin-top: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .contact-info p {
+            margin: 1rem 0;
+        }
+
+        /* 푸터 */
+        footer {
+            background: rgba(26, 37, 47, 0.9);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        /* 반응형 */
+        @media (max-width: 768px) {
+            nav ul {
+                gap: 1rem;
+                font-size: 0.9rem;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .about-content {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 네비게이션 -->
+    <nav>
+        <div class="container">
+            <div class="logo">회사명</div>
+            <ul>
+                <li><a href="#home">홈</a></li>
+                <li><a href="#about">소개</a></li>
+                <li><a href="#services">서비스</a></li>
+                <li><a href="#contact">연락처</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 히어로 섹션 -->
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>혁신과 품질로 함께 성장합니다</h1>
+            <p>최고의 서비스로 고객의 성공을 만들어갑니다</p>
+            <a href="#contact" class="btn">지금 시작하기</a>
+        </div>
+    </section>
+
+    <!-- 회사 소개 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">회사 소개</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>저희 회사는 2020년 설립된 이래로 고객 중심의 가치를 추구하며 성장해왔습니다.</p>
+                    <p>혁신적인 기술과 전문성을 바탕으로 최고 품질의 서비스를 제공하고 있으며, 고객의 만족과 성공이 저희의 목표입니다.</p>
+                    <p>전문 팀과 함께 고객의 비즈니스 성장을 지원하며 신뢰할 수 있는 파트너가 되겠습니다.</p>
+                </div>
+                <div class="about-image">
+                    회사 이미지
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 서비스 -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">주요 서비스</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">💼</div>
+                    <h3>비즈니스 컨설팅</h3>
+                    <p>전문 컨설턴트가 귀하의 비즈니스 성장을 위한 맞춤형 솔루션을 제공합니다.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>IT 솔루션</h3>
+                    <p>최신 기술을 활용한 효율적인 IT 인프라 구축 및 관리 서비스를 제공합니다.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📊</div>
+                    <h3>데이터 분석</h3>
+                    <p>빅데이터 분석을 통해 비즈니스 인사이트를 제공하고 의사결정을 지원합니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 연락처 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2 class="section-title" style="color: white;">연락처</h2>
+                <div class="contact-info">
+                    <p><strong>주소:</strong> 서울특별시 강남구 테헤란로 123</p>
+                    <p><strong>전화:</strong> 02-1234-5678</p>
+                    <p><strong>이메일:</strong> contact@company.com</p>
+                    <p><strong>영업시간:</strong> 평일 09:00 - 18:00</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer>
+        <p>&copy; 2024 회사명. All rights reserved.</p>
+    </footer>
+</body>
+</html>
